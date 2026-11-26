@@ -1,0 +1,1863 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Kool Moon Motel | Ravenshoe Queensland</title>
+
+<meta name="description" content="Kool Moon Motel in Ravenshoe, Queensland. Comfortable accommodation, convenient location and friendly country hospitality.">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:#263238;
+    background:#f8f6f1;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.container{
+    width:90%;
+    max-width:1180px;
+    margin:auto;
+}
+
+/* =========================
+   SAMPLE POPUP
+========================= */
+
+.popup{
+    position:fixed;
+    inset:0;
+    background:rgba(20,30,25,.78);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    z-index:9999;
+    padding:20px;
+}
+
+.popup-box{
+    background:#fff;
+    max-width:540px;
+    width:100%;
+    padding:42px 32px;
+    text-align:center;
+    border-radius:18px;
+    box-shadow:0 25px 80px rgba(0,0,0,.35);
+}
+
+.popup-label{
+    display:inline-block;
+    background:#d9a441;
+    color:#fff;
+    padding:7px 16px;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1.5px;
+    margin-bottom:20px;
+}
+
+.popup h2{
+    font-family:Georgia,serif;
+    font-size:32px;
+    color:#24362c;
+    margin-bottom:14px;
+}
+
+.popup p{
+    color:#68736c;
+    margin-bottom:12px;
+}
+
+.popup-tech{
+    margin:22px 0;
+    padding:18px;
+    background:#f7f3e8;
+    border-radius:12px;
+}
+
+.popup-tech strong{
+    display:block;
+    color:#26382e;
+    margin-bottom:7px;
+}
+
+.popup-tech a{
+    color:#b57b17;
+    font-weight:bold;
+}
+
+.popup button{
+    border:0;
+    background:#26382e;
+    color:white;
+    padding:13px 28px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    background:#24362c;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.nav{
+    min-height:76px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.logo{
+    font-family:Georgia,serif;
+    font-size:25px;
+    letter-spacing:.5px;
+}
+
+.logo span{
+    display:block;
+    font-family:Arial,sans-serif;
+    font-size:10px;
+    letter-spacing:3px;
+    color:#d9b765;
+    margin-top:-3px;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+    align-items:center;
+}
+
+nav a{
+    font-size:14px;
+    color:#f4f4f4;
+}
+
+nav a:hover{
+    color:#e1bb66;
+}
+
+.nav-btn{
+    background:#d9a441;
+    color:#fff!important;
+    padding:11px 17px;
+    border-radius:6px;
+    font-weight:bold;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:620px;
+    display:flex;
+    align-items:center;
+    background:
+        linear-gradient(90deg,rgba(27,43,34,.92),rgba(27,43,34,.68),rgba(27,43,34,.28)),
+        url("https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1800&q=85")
+        center/cover;
+    color:#fff;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.eyebrow{
+    text-transform:uppercase;
+    letter-spacing:3px;
+    font-size:13px;
+    color:#e2bd68;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.hero h1{
+    font-family:Georgia,serif;
+    font-size:clamp(45px,6vw,76px);
+    line-height:1;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:580px;
+    font-size:18px;
+    color:#f0f0ed;
+    margin-bottom:30px;
+}
+
+.buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 23px;
+    border-radius:6px;
+    font-weight:bold;
+    transition:.2s;
+}
+
+.btn-primary{
+    background:#d9a441;
+    color:white;
+}
+
+.btn-secondary{
+    border:1px solid rgba(255,255,255,.7);
+    color:white;
+}
+
+.btn:hover{
+    transform:translateY(-2px);
+}
+
+/* =========================
+   QUICK INFO
+========================= */
+
+.quick{
+    background:#fff;
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.quick-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+}
+
+.quick-item{
+    padding:23px 15px;
+    text-align:center;
+    border-right:1px solid #eee;
+}
+
+.quick-item:last-child{
+    border:0;
+}
+
+.quick-item strong{
+    display:block;
+    color:#24362c;
+    margin-bottom:4px;
+}
+
+.quick-item span{
+    color:#777;
+    font-size:13px;
+}
+
+/* =========================
+   SECTION
+========================= */
+
+section{
+    padding:90px 0;
+}
+
+.section-heading{
+    text-align:center;
+    max-width:680px;
+    margin:0 auto 48px;
+}
+
+.section-heading small{
+    text-transform:uppercase;
+    color:#b17b1d;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.section-heading h2{
+    font-family:Georgia,serif;
+    font-size:42px;
+    color:#26382e;
+    margin:10px 0 15px;
+}
+
+.section-heading p{
+    color:#68716c;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about-image{
+    min-height:460px;
+    border-radius:14px;
+    background:
+        linear-gradient(rgba(20,35,27,.08),rgba(20,35,27,.08)),
+        url("https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1000&q=80")
+        center/cover;
+}
+
+.about-text h2{
+    font-family:Georgia,serif;
+    font-size:42px;
+    color:#26382e;
+    margin:10px 0 20px;
+}
+
+.about-text p{
+    color:#68716c;
+    margin-bottom:17px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+    margin-top:25px;
+}
+
+.feature{
+    background:#fff;
+    padding:16px;
+    border-radius:8px;
+    border-left:4px solid #d9a441;
+}
+
+.feature strong{
+    display:block;
+    color:#26382e;
+}
+
+/* =========================
+   ROOMS
+========================= */
+
+.rooms{
+    background:#eef0eb;
+}
+
+.room-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.room{
+    background:#fff;
+    border-radius:13px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,.07);
+}
+
+.room-img{
+    height:230px;
+    background-size:cover;
+    background-position:center;
+}
+
+.room-1{
+    background-image:url("https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=80");
+}
+
+.room-2{
+    background-image:url("https://images.unsplash.com/photo-1591088398332-8a7791972843?auto=format&fit=crop&w=900&q=80");
+}
+
+.room-3{
+    background-image:url("https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=900&q=80");
+}
+
+.room-content{
+    padding:25px;
+}
+
+.room-content h3{
+    font-family:Georgia,serif;
+    font-size:25px;
+    color:#26382e;
+    margin-bottom:8px;
+}
+
+.room-content p{
+    color:#68716c;
+    font-size:14px;
+}
+
+.room-list{
+    margin:15px 0;
+    padding-left:18px;
+    color:#59635d;
+    font-size:14px;
+}
+
+/* =========================
+   AMENITIES
+========================= */
+
+.amenities{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.amenity{
+    background:#fff;
+    padding:25px 18px;
+    text-align:center;
+    border-radius:10px;
+    border:1px solid #e5e2d9;
+}
+
+.amenity-icon{
+    font-size:29px;
+    margin-bottom:12px;
+}
+
+.amenity strong{
+    display:block;
+    margin-bottom:5px;
+    color:#26382e;
+}
+
+.amenity span{
+    font-size:13px;
+    color:#737a75;
+}
+
+/* =========================
+   PROMO
+========================= */
+
+.website-offer{
+    background:#f8efd9;
+    border-top:5px solid #d4a445;
+    border-bottom:5px solid #d4a445;
+    position:relative;
+    overflow:hidden;
+}
+
+.ribbon{
+    position:absolute;
+    right:-48px;
+    top:27px;
+    transform:rotate(40deg);
+    background:#26382e;
+    color:white;
+    padding:9px 55px;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.offer-grid{
+    display:grid;
+    grid-template-columns:1.4fr .8fr;
+    gap:45px;
+    align-items:center;
+}
+
+.offer-text small{
+    color:#aa7619;
+    font-weight:bold;
+    letter-spacing:2px;
+}
+
+.offer-text h2{
+    font-family:Georgia,serif;
+    font-size:42px;
+    line-height:1.15;
+    color:#26382e;
+    margin:10px 0 15px;
+}
+
+.offer-text p{
+    color:#626a64;
+    margin-bottom:20px;
+}
+
+.benefits{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+    margin-top:22px;
+}
+
+.benefit{
+    background:rgba(255,255,255,.75);
+    padding:13px;
+    border-radius:7px;
+    font-size:13px;
+    font-weight:bold;
+    color:#37453c;
+}
+
+.price-card{
+    background:#fff;
+    padding:38px 30px;
+    border-radius:15px;
+    box-shadow:0 15px 40px rgba(68,54,20,.12);
+    text-align:center;
+}
+
+.price-card h3{
+    color:#26382e;
+    font-family:Georgia,serif;
+    font-size:24px;
+}
+
+.price{
+    font-size:50px;
+    font-weight:900;
+    color:#b57b17;
+    margin:10px 0;
+}
+
+.price small{
+    font-size:15px;
+    color:#777;
+}
+
+.renew{
+    display:inline-block;
+    background:#26382e;
+    color:#fff;
+    padding:8px 14px;
+    border-radius:5px;
+    font-weight:bold;
+    font-size:13px;
+    margin-bottom:20px;
+}
+
+/* =========================
+   LOVE THIS WEBSITE
+========================= */
+
+.love{
+    padding:65px 0;
+    background:#fff;
+}
+
+.love-box{
+    background:#f3eee3;
+    border:2px solid #d7bf8b;
+    border-radius:16px;
+    padding:50px;
+    text-align:center;
+}
+
+.love-box h2{
+    font-family:Georgia,serif;
+    color:#26382e;
+    font-size:40px;
+}
+
+.love-box p{
+    max-width:720px;
+    margin:15px auto 25px;
+    color:#656d68;
+}
+
+.domain{
+    display:inline-block;
+    padding:10px 18px;
+    background:#fff;
+    border:1px solid #ddd3bb;
+    border-radius:6px;
+    font-weight:bold;
+    color:#a36e12;
+    margin-bottom:20px;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:14px;
+}
+
+.gallery div{
+    height:220px;
+    border-radius:10px;
+    background-size:cover;
+    background-position:center;
+}
+
+.g1{
+    background-image:url("https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=700&q=80");
+}
+
+.g2{
+    background-image:url("https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=700&q=80");
+}
+
+.g3{
+    background-image:url("https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=700&q=80");
+}
+
+.g4{
+    background-image:url("https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=700&q=80");
+}
+
+/* =========================
+   REVIEWS
+========================= */
+
+.reviews{
+    background:#eef0eb;
+}
+
+.review-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.review{
+    background:#fff;
+    padding:28px;
+    border-radius:12px;
+}
+
+.stars{
+    color:#c28b20;
+    margin-bottom:12px;
+}
+
+.review p{
+    color:#5e6861;
+    font-style:italic;
+}
+
+.review strong{
+    display:block;
+    margin-top:18px;
+    color:#26382e;
+}
+
+/* =========================
+   LOCATION
+========================= */
+
+.location-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:35px;
+}
+
+.map{
+    min-height:390px;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.map iframe{
+    width:100%;
+    height:100%;
+    min-height:390px;
+    border:0;
+}
+
+.contact-box{
+    background:#26382e;
+    color:white;
+    border-radius:12px;
+    padding:40px;
+}
+
+.contact-box h2{
+    font-family:Georgia,serif;
+    font-size:36px;
+    margin-bottom:20px;
+}
+
+.contact-item{
+    margin:18px 0;
+}
+
+.contact-item small{
+    display:block;
+    color:#d9b765;
+    text-transform:uppercase;
+    font-size:11px;
+    letter-spacing:1.5px;
+    margin-bottom:3px;
+}
+
+.contact-item a{
+    color:white;
+}
+
+.contact-form{
+    margin-top:25px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:13px;
+    margin-bottom:10px;
+    border:0;
+    border-radius:5px;
+    font-family:inherit;
+}
+
+.contact-form textarea{
+    min-height:110px;
+    resize:vertical;
+}
+
+.contact-form button{
+    width:100%;
+    padding:14px;
+    border:0;
+    border-radius:5px;
+    background:#d9a441;
+    color:#fff;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#19251f;
+    color:#d9ddd9;
+    padding-top:55px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr;
+    gap:40px;
+    padding-bottom:45px;
+}
+
+.footer-brand h2{
+    font-family:Georgia,serif;
+    color:#fff;
+    margin-bottom:10px;
+}
+
+.footer-brand p{
+    color:#9fa8a2;
+    max-width:430px;
+}
+
+.footer-col h3{
+    color:#fff;
+    margin-bottom:15px;
+}
+
+.footer-col a{
+    display:block;
+    color:#aeb6b0;
+    margin:8px 0;
+    font-size:14px;
+}
+
+.footer-col a:hover{
+    color:#d9b765;
+}
+
+.footer-bottom{
+    border-top:1px solid rgba(255,255,255,.1);
+    text-align:center;
+    padding:25px 15px;
+    font-size:13px;
+    color:#89938d;
+}
+
+.footer-bottom a{
+    color:#d9b765;
+    font-weight:bold;
+}
+
+/* =========================
+   FLOATING TECHNIZEN
+========================= */
+
+.tech-float{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#26382e;
+    color:#fff;
+    padding:13px 18px;
+    border-radius:30px;
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+    font-size:13px;
+    font-weight:bold;
+    z-index:900;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    nav{
+        display:none;
+    }
+
+    .quick-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .about-grid,
+    .offer-grid,
+    .location-grid{
+        grid-template-columns:1fr;
+    }
+
+    .room-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .amenities{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .gallery{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .review-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:600px){
+
+    .hero{
+        min-height:580px;
+    }
+
+    .hero h1{
+        font-size:46px;
+    }
+
+    section{
+        padding:65px 0;
+    }
+
+    .section-heading h2,
+    .about-text h2,
+    .offer-text h2{
+        font-size:34px;
+    }
+
+    .quick-grid,
+    .room-grid,
+    .amenities,
+    .gallery,
+    .benefits{
+        grid-template-columns:1fr;
+    }
+
+    .quick-item{
+        border-bottom:1px solid #eee;
+    }
+
+    .love-box{
+        padding:35px 20px;
+    }
+
+    .love-box h2{
+        font-size:32px;
+    }
+
+    .tech-float{
+        right:12px;
+        bottom:12px;
+        font-size:12px;
+    }
+
+    .ribbon{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     SAMPLE POPUP
+========================= -->
+
+<div class="popup" id="samplePopup">
+
+    <div class="popup-box">
+
+        <div class="popup-label">
+            SAMPLE WEBSITE CONCEPT
+        </div>
+
+        <h2>This Website Is A Sample</h2>
+
+        <p>
+            This website has been created as a sample concept
+            for <strong>Kool Moon Motel</strong>.
+        </p>
+
+        <p>
+            It demonstrates how a professional motel website
+            could look and function online.
+        </p>
+
+        <div class="popup-tech">
+
+            <strong>
+                Website Concept by Technizen Solutions
+            </strong>
+
+            All rights reserved to Technizen Solutions.
+
+            <br><br>
+
+            <a href="https://technizen.com.au/" target="_blank">
+                technizen.com.au
+            </a>
+
+            <br>
+
+            WhatsApp:
+            <a href="https://wa.me/61342361236" target="_blank">
+                +61 3 4236 1236
+            </a>
+
+        </div>
+
+        <button onclick="closePopup()">
+            VIEW WEBSITE
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+    <div class="container nav">
+
+        <a href="#" class="logo">
+            KOOL MOON
+            <span>MOTEL · RAVENSHOE</span>
+        </a>
+
+        <nav>
+
+            <a href="#about">About</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#location">Contact</a>
+
+            <a
+                href="https://technizen.com.au/promo"
+                target="_blank"
+                class="nav-btn">
+                ENQUIRE NOW
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                Ravenshoe · Queensland
+            </div>
+
+            <h1>
+                Rest Easy.<br>
+                Stay Local.
+            </h1>
+
+            <p>
+                Welcome to Kool Moon Motel — a comfortable
+                place to stay while exploring Ravenshoe and
+                the beautiful Atherton Tablelands.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#rooms" class="btn btn-primary">
+                    Explore Rooms
+                </a>
+
+                <a href="#location" class="btn btn-secondary">
+                    Make An Enquiry
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     QUICK INFO
+========================= -->
+
+<div class="quick">
+
+    <div class="container quick-grid">
+
+        <div class="quick-item">
+            <strong>Comfortable Rooms</strong>
+            <span>Relax after a day exploring</span>
+        </div>
+
+        <div class="quick-item">
+            <strong>Ravenshoe</strong>
+            <span>Convenient local location</span>
+        </div>
+
+        <div class="quick-item">
+            <strong>Friendly Stay</strong>
+            <span>Country hospitality</span>
+        </div>
+
+        <div class="quick-item">
+            <strong>Easy Enquiry</strong>
+            <span>Contact us for availability</span>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image"></div>
+
+        <div class="about-text">
+
+            <small class="eyebrow">
+                Welcome To Kool Moon
+            </small>
+
+            <h2>
+                Your Comfortable Base In Ravenshoe
+            </h2>
+
+            <p>
+                Whether you're passing through the Tablelands,
+                visiting family or discovering the region,
+                Kool Moon Motel offers a convenient place to
+                relax and recharge.
+            </p>
+
+            <p>
+                Located on Moore Street in Ravenshoe, our motel
+                gives guests an easy base for discovering the
+                town and surrounding natural attractions.
+            </p>
+
+            <div class="features">
+
+                <div class="feature">
+                    <strong>Comfortable Stay</strong>
+                    Relax and recharge.
+                </div>
+
+                <div class="feature">
+                    <strong>Great Location</strong>
+                    Convenient Ravenshoe base.
+                </div>
+
+                <div class="feature">
+                    <strong>Local Experience</strong>
+                    Discover the Tablelands.
+                </div>
+
+                <div class="feature">
+                    <strong>Easy Enquiries</strong>
+                    Contact us directly.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     ROOMS
+========================= -->
+
+<section class="rooms" id="rooms">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>Accommodation</small>
+
+            <h2>
+                A Room For A Good Night's Rest
+            </h2>
+
+            <p>
+                A simple, comfortable stay for travellers
+                exploring Ravenshoe and the surrounding region.
+            </p>
+
+        </div>
+
+
+        <div class="room-grid">
+
+            <div class="room">
+
+                <div class="room-img room-1"></div>
+
+                <div class="room-content">
+
+                    <h3>
+                        Standard Room
+                    </h3>
+
+                    <p>
+                        A comfortable option for travellers
+                        looking for a relaxing overnight stay.
+                    </p>
+
+                    <ul class="room-list">
+                        <li>Comfortable sleeping area</li>
+                        <li>Private accommodation</li>
+                        <li>Ideal for short stays</li>
+                    </ul>
+
+                    <a
+                        href="#location"
+                        class="btn btn-primary">
+                        Enquire
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="room">
+
+                <div class="room-img room-2"></div>
+
+                <div class="room-content">
+
+                    <h3>
+                        Double Room
+                    </h3>
+
+                    <p>
+                        A welcoming room designed for couples
+                        or two guests travelling together.
+                    </p>
+
+                    <ul class="room-list">
+                        <li>Comfortable bedding</li>
+                        <li>Relaxing atmosphere</li>
+                        <li>Convenient location</li>
+                    </ul>
+
+                    <a
+                        href="#location"
+                        class="btn btn-primary">
+                        Enquire
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="room">
+
+                <div class="room-img room-3"></div>
+
+                <div class="room-content">
+
+                    <h3>
+                        Family Stay
+                    </h3>
+
+                    <p>
+                        A practical accommodation option for
+                        families visiting the Ravenshoe region.
+                    </p>
+
+                    <ul class="room-list">
+                        <li>Spacious accommodation</li>
+                        <li>Family friendly</li>
+                        <li>Ideal for regional trips</li>
+                    </ul>
+
+                    <a
+                        href="#location"
+                        class="btn btn-primary">
+                        Enquire
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     AMENITIES
+========================= -->
+
+<section id="amenities">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>Stay With Us</small>
+
+            <h2>
+                Simple Things That Matter
+            </h2>
+
+        </div>
+
+
+        <div class="amenities">
+
+            <div class="amenity">
+                <div class="amenity-icon">🛏️</div>
+                <strong>Comfortable Rooms</strong>
+                <span>Relax after your journey.</span>
+            </div>
+
+            <div class="amenity">
+                <div class="amenity-icon">📍</div>
+                <strong>Central Location</strong>
+                <span>Stay close to Ravenshoe.</span>
+            </div>
+
+            <div class="amenity">
+                <div class="amenity-icon">🚗</div>
+                <strong>Easy Access</strong>
+                <span>Convenient for road travellers.</span>
+            </div>
+
+            <div class="amenity">
+                <div class="amenity-icon">🌿</div>
+                <strong>Tablelands Escape</strong>
+                <span>Explore the surrounding region.</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     TECHNIZEN SALES SECTION
+========================= -->
+
+<section class="website-offer">
+
+    <div class="ribbon">
+        SPECIAL WEBSITE OFFER
+    </div>
+
+    <div class="container offer-grid">
+
+        <div class="offer-text">
+
+            <small>
+                TURN YOUR BUSINESS ONLINE
+            </small>
+
+            <h2>
+                Give Your Motel A Website Guests Can Trust.
+            </h2>
+
+            <p>
+                A professional website helps customers discover
+                your motel, check your services, make enquiries
+                and contact you anytime — even when you're closed.
+            </p>
+
+            <div class="benefits">
+
+                <div class="benefit">
+                    🌐 Custom Domain
+                </div>
+
+                <div class="benefit">
+                    🛡️ Brand Protection
+                </div>
+
+                <div class="benefit">
+                    ⏰ 24/7 Availability
+                </div>
+
+                <div class="benefit">
+                    📅 Booking Enquiries
+                </div>
+
+                <div class="benefit">
+                    🔎 Organic Traffic
+                </div>
+
+                <div class="benefit">
+                    📣 Brand Awareness
+                </div>
+
+                <div class="benefit">
+                    ⭐ More Credibility
+                </div>
+
+                <div class="benefit">
+                    📱 Mobile Friendly
+                </div>
+
+                <div class="benefit">
+                    📩 More Enquiries
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="price-card">
+
+            <h3>
+                Launch Your Website
+            </h3>
+
+            <div class="price">
+                A$299
+            </div>
+
+            <small>
+                for the first year
+            </small>
+
+            <br><br>
+
+            <div class="renew">
+                RENEWAL 60% OFF
+            </div>
+
+            <p>
+                Includes a professional single-page
+                business website concept.
+            </p>
+
+            <br>
+
+            <a
+                href="https://technizen.com.au/promo"
+                target="_blank"
+                class="btn btn-primary">
+
+                ORDER THIS WEBSITE →
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     LOVE THIS WEBSITE
+========================= -->
+
+<section class="love">
+
+    <div class="container">
+
+        <div class="love-box">
+
+            <div class="eyebrow">
+                WEBSITE FOR YOUR BUSINESS
+            </div>
+
+            <h2>
+                LOVE THIS WEBSITE?
+            </h2>
+
+            <p>
+                We can build a similar website for your motel,
+                hotel, restaurant, farm stay or local business —
+                or create something completely different and
+                even better.
+            </p>
+
+            <div class="domain">
+                yourbusiness.com.au
+            </div>
+
+            <p>
+                Build your own online identity with a custom domain,
+                professional design and a website that works for
+                your business 24/7.
+            </p>
+
+            <a
+                href="https://technizen.com.au/promo"
+                target="_blank"
+                class="btn btn-primary">
+
+                CONTACT TECHNIZEN →
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     GALLERY
+========================= -->
+
+<section id="gallery">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>Gallery</small>
+
+            <h2>
+                Discover The Stay
+            </h2>
+
+            <p>
+                A visual preview of the kind of experience
+                your guests can expect.
+            </p>
+
+        </div>
+
+
+        <div class="gallery">
+
+            <div class="g1"></div>
+            <div class="g2"></div>
+            <div class="g3"></div>
+            <div class="g4"></div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     REVIEWS
+========================= -->
+
+<section class="reviews">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <small>Guest Experience</small>
+
+            <h2>
+                A Stay Worth Remembering
+            </h2>
+
+        </div>
+
+
+        <div class="review-grid">
+
+            <div class="review">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "A convenient place to stay while exploring
+                    the Ravenshoe area. Comfortable and easy."
+                </p>
+
+                <strong>
+                    — Guest Review
+                </strong>
+
+            </div>
+
+
+            <div class="review">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "Great location for travellers passing
+                    through the Tablelands."
+                </p>
+
+                <strong>
+                    — Guest Review
+                </strong>
+
+            </div>
+
+
+            <div class="review">
+
+                <div class="stars">
+                    ★★★★★
+                </div>
+
+                <p>
+                    "A relaxing base after a long day on
+                    the road."
+                </p>
+
+                <strong>
+                    — Guest Review
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     LOCATION
+========================= -->
+
+<section id="location">
+
+    <div class="container">
+
+        <div class="location-grid">
+
+            <div class="map">
+
+                <iframe
+                    src="https://www.google.com/maps?q=Kool+Moon+Motel,+6+Moore+St,+Ravenshoe+QLD+4872,+Australia&output=embed"
+                    loading="lazy">
+                </iframe>
+
+            </div>
+
+
+            <div class="contact-box">
+
+                <h2>
+                    Plan Your Stay
+                </h2>
+
+                <p>
+                    Looking for accommodation in Ravenshoe?
+                    Send us an enquiry.
+                </p>
+
+
+                <div class="contact-item">
+
+                    <small>
+                        Address
+                    </small>
+
+                    6 Moore St,<br>
+                    Ravenshoe QLD 4872,<br>
+                    Australia
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <small>
+                        Phone
+                    </small>
+
+                    <a href="tel:+61740976407">
+                        +61 7 4097 6407
+                    </a>
+
+                </div>
+
+
+                <form
+                    class="contact-form"
+                    onsubmit="sendTechnizenWhatsApp(event)">
+
+                    <input
+                        type="text"
+                        id="guestName"
+                        placeholder="Your Name"
+                        required>
+
+                    <input
+                        type="text"
+                        id="guestDates"
+                        placeholder="Preferred dates">
+
+                    <textarea
+                        id="guestMessage"
+                        placeholder="Your enquiry"
+                        required></textarea>
+
+                    <button type="submit">
+                        SEND ENQUIRY
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+
+            <h2>
+                Kool Moon Motel
+            </h2>
+
+            <p>
+                A motel website sample concept for
+                Kool Moon Motel, Ravenshoe Queensland.
+            </p>
+
+        </div>
+
+
+        <div class="footer-col">
+
+            <h3>
+                Explore
+            </h3>
+
+            <a href="#about">About</a>
+            <a href="#rooms">Rooms</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#location">Contact</a>
+
+        </div>
+
+
+        <div class="footer-col">
+
+            <h3>
+                Contact
+            </h3>
+
+            <a href="tel:+61740976407">
+                +61 7 4097 6407
+            </a>
+
+            <a href="#location">
+                6 Moore St, Ravenshoe QLD 4872
+            </a>
+
+            <a
+                href="https://www.facebook.com/profile.php?id=100079342539812&sk=directory_intro"
+                target="_blank">
+
+                Facebook
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        This sample website was developed by
+        <a href="https://technizen.in/">
+            Technizen Solutions
+        </a>.
+
+        <br><br>
+
+        Want a website like this for your business?
+        Contact Technizen Solutions.
+
+        <br><br>
+
+        © 2026 Technizen Solutions · Sample Website Concept
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     FLOATING TECHNIZEN BUTTON
+========================= -->
+
+<a
+    href="https://wa.me/61342361236"
+    target="_blank"
+    class="tech-float">
+
+    💬 Contact Technizen
+
+</a>
+
+
+<script>
+
+/* =========================
+   POPUP
+========================= */
+
+function closePopup(){
+
+    document.getElementById("samplePopup").style.display = "none";
+
+}
+
+
+/* =========================
+   TECHNIZEN WHATSAPP FORM
+========================= */
+
+function sendTechnizenWhatsApp(event){
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("guestName").value;
+
+    const dates =
+        document.getElementById("guestDates").value;
+
+    const message =
+        document.getElementById("guestMessage").value;
+
+
+    const text =
+        "Hello Technizen Solutions,%0A%0A" +
+        "I am interested in the Kool Moon Motel sample website.%0A%0A" +
+        "Name: " + encodeURIComponent(name) + "%0A" +
+        "Preferred Dates: " + encodeURIComponent(dates) + "%0A" +
+        "Message: " + encodeURIComponent(message);
+
+
+    window.open(
+        "https://wa.me/61342361236?text=" + text,
+        "_blank"
+    );
+
+}
+
+</script>
+
+</body>
+</html>
